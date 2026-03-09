@@ -1,0 +1,225 @@
+body {
+    background: #1d1a19;
+    color: #C7AB59;
+    font-family: Verdana;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.box {
+    background: linear-gradient(#130E0C, #302718 90%);
+	color: #C7AB59;
+    text-shadow: 0 0 10px #DED2A8;
+    box-shadow: 10px 10px 30px #000;
+    padding-left: 100px;
+    padding-right: 100px;
+    border-radius: 30px;
+    width: 350px;
+}
+
+form {
+    margin-bottom: 50px;
+    font-weight: bold;
+    background: linear-gradient(#130E0C, #302718 90%);
+	color: #C7AB59;
+    text-shadow: 0 0 10px #DED2A8;
+    box-shadow: 10px 10px 30px #000;
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border-radius: 30px;
+    width: 400px;
+}
+
+.logo {
+	order: 1;
+    margin:auto;
+	width: 150px;
+	height: 150px;
+	background-image: url(../Imagini/logo1.png);
+	background-size: 100%;
+	background-repeat: no-repeat;
+}
+
+input {
+    margin-bottom: 10px;
+    flex: 1;
+	width: 100%;
+	transition: 0.3s ease;
+	color: #C7AB59;
+	background: #1d1a19;
+	padding: 12px 12px;
+	border-radius: 30px;
+	letter-spacing: 0.5px;
+	box-sizing: border-box;
+	border: none;
+	outline: none;
+}
+
+input:hover {
+    background: #11100f;
+	color: #DED2A8;
+	text-shadow: 0px 0px 4px #DED2A8;
+	letter-spacing: 1px;
+}
+
+.cutie_parola {
+    margin-bottom: 10px;
+	width: 100%;
+    box-sizing: border-box;
+    display: flex;
+	position: relative;
+	flex: 1;
+	transition: 0.3s ease;
+	color: #C7AB59;
+	background: #1d1a19;
+	border-radius: 30px;
+	letter-spacing: 0.5px;
+	border: none;
+	outline: none;
+}
+
+.cutie_parola input {
+    width: 100%;
+    margin-bottom: 10px;
+    all:initial;
+}
+
+.cutie_parola input {
+	width: 100%;
+	background: none;
+	border: none;
+	padding: 12px 12px;
+	border-radius: 30px;
+	transition: 0.3s ease;
+	box-sizing: border-box;
+	outline: none;
+	color: #C7AB59;
+}
+
+.cutie_parola input:hover {
+	background: #11100f;
+	color: #DED2A8;
+	text-shadow: 0px 0px 4px #DED2A8;
+	letter-spacing: 1px;
+}
+
+.ochi_parola {
+	position: absolute;
+	top: 50%;
+	right: 15px;
+	transform: translateY(-50%);
+	cursor: pointer;
+	color: #C7AB59;
+	transition: 0.3s ease;
+}
+
+.ochi_parola:hover {
+	color: #DED2A8;
+	transform: translateY(-50%) scale(1.1);
+	text-shadow: 0 0 6px #DED2A8;
+}
+
+.cutie_parola input:focus + .ochi_parola {
+	color: #DED2A8;
+}
+
+button {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: #302718;
+    background: linear-gradient(#C7AB59, #DED2A8);
+    border: none;
+	cursor: pointer;
+    letter-spacing: 0.5px;
+	transition: 0.3s ease;
+    flex: 1;
+	width: 100%;
+	padding: 8px 12px;
+	border-radius: 30px;
+	box-sizing: border-box;
+	outline: none;
+}
+
+button:hover {
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 6px #000;
+    box-shadow: 0 0 10px #DED2A8;
+}
+
+.redirectionare_autentificare {
+	letter-spacing: 0.5px;
+	padding-top: 20px;
+	text-align: center;
+	font-size: 13px;
+	color: #C7AB59;
+}
+
+.redirectionare_autentificare a {
+	text-decoration: none;
+	letter-spacing: 0.5px;
+	margin-left: 5px;
+	color: #DED2A8;
+	font-weight: bold;
+	transition: 0.3s ease;
+}
+
+.redirectionare_autentificare a:hover {
+	text-decoration: underline;
+	letter-spacing: 1px;
+	text-shadow: 0 0 6px #DED2A8;
+}
+
+.signin_submit {
+	margin-top: 15px;
+	width: 100%;
+	height: 45px;
+	border-radius: 30px;
+	font-weight: bold;
+	letter-spacing: 0.5px;
+	background: linear-gradient(#C7AB59, #DED2A8);
+	color: #302718;
+	border: none;
+	cursor: pointer;
+	box-shadow: 0 0 10px #DED2A8;
+	transition: 0.3s ease;
+}
+
+.signin_submit:hover {
+	letter-spacing: 1px;
+	text-shadow: 2px 2px 6px #000;
+	box-shadow: 0 0 15px #DED2A8;
+}
+
+.social {
+	height: 42px;
+	border-radius: 30px;
+	border: 2px solid #C7AB59;
+	background: #1d1a19;
+	color: #C7AB59;
+	font-weight: bold;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+	cursor: pointer;
+	transition: 0.3s ease;
+}
+
+.social:hover {
+	background: #11100f;
+	letter-spacing: 1px;
+	color: #DED2A8;
+	box-shadow: 0 0 10px #DED2A8;
+	text-shadow: 0px 0px 6px #DED2A8;
+}
+
+.social i {
+	font-size: 16px;
+}
+
+.eroare { color: #ff6b6b; margin-top: 10px; }
+.succes { color: #4cd137; margin-top: 10px; }

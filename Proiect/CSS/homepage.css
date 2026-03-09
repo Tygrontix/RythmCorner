@@ -1,0 +1,133 @@
+* {
+	Margin:0;
+	Padding:0;
+}
+
+/* ----------------------------- | Nav nu stiu dc dar am nevoie de asta| ------------------------------ */
+
+nav button {
+	top: 0;
+	left: 0;
+	order: 3;
+	white-space: normal;
+	margin: 0px 10px;
+	letter-spacing: -1px;
+	transition: 0.5s;
+	color: #C7AB59;
+	border: none;
+	background: none;
+	border-radius: 10px;
+	cursor: pointer;
+	animation: slideIn 1s forwards;
+}
+
+/* ----------------------------- | Slider | ------------------------------ */
+
+.hl_main {
+	margin-left: 5%;
+	margin-right: 5%;
+	margin-top: 2%;
+	margin-bottom: 2%;
+
+	opacity: 50%;
+	border-top: 1px solid #C7AB59;
+	box-shadow: 0px 0px 6px #DED2A8;;
+  	width: 90%;
+}
+
+.slider {
+    margin: 2% 5%;
+    overflow: hidden;
+    position: relative;
+    width: 90%;
+    height: 55dvh;
+    display: flex;
+    align-items: center;
+	overflow-x: hidden;
+ 	overflow-y: visible; 
+}
+
+.cutie_slider {
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.banda_slider {
+    display: flex;
+    gap: 20px;
+    height: 100%;
+    transition: 0.3s ease;
+}
+
+.slide_card {
+	min-width: 22%;
+    height: auto;
+    background: #130E0C;
+    border-radius: 30px;
+    padding: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+	object-fit: contain;
+}
+
+.slide_card img {
+    max-width: 200%;
+    max-height: 200%;
+	border-radius: 30px;
+    object-fit: contain;
+    transition: 0.3s ease;
+}
+
+/* Butoane Slider */
+
+.slider_button {
+    position: absolute;
+    z-index: 2;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: none;
+    background: rgba(0,0,0,0.6);
+    color: #DED2A8;
+    font-size: 22px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.slider_button:hover {
+    background: linear-gradient(#C7AB59, #DED2A8);
+    color: #302718;
+}
+
+.slider_button.inapoi {
+    left: 15px;
+}
+
+.slider_button.inainte {
+    right: 15px;
+}
+
+.container {
+	margin-left: 5%;
+	margin-right: 5%;
+	width: 100%;
+	height: 30dvh;
+}
+
+/**/
+
+body {
+	width: 100%;
+	height: 3000px;
+	padding: 0px;
+	overflow-y: auto;
+	line-height: 1.8;
+	background-color: #2E2622;
+	color: #C7AB59;
+	overflow-x: hidden;
+}

@@ -1,0 +1,296 @@
+* {
+	Margin:0;
+	Padding:0;
+}
+
+/* ----------------------------- | Nav nu stiu dc dar am nevoie de asta | ------------------------------ */
+
+nav button {
+	top: 0;
+	left: 0;
+	order: 3;
+	white-space: normal;
+	margin: 0px 10px;
+	letter-spacing: -1px;
+	transition: 0.5s;
+	color: #C7AB59;
+	border: none;
+	background: none;
+	border-radius: 10px;
+	cursor: pointer;
+	animation: slideIn 1s forwards;
+}
+
+.hl_main {
+	margin-left: 5%;
+	margin-right: 5%;
+	margin-top: 2%;
+	margin-bottom: 2%;
+
+	opacity: 50%;
+	border-top: 1px solid #C7AB59;
+	box-shadow: 0px 0px 6px #DED2A8;;
+  	width: 90%;
+}
+
+.container {
+	margin-left: 5%;
+	margin-right: 5%;
+	width: 100%;
+	height: 30dvh;
+}
+
+/* ----------------------------- | Filtre cautare | ------------------------------ */
+
+.hl {
+	opacity: 50%;
+	border-top: 1px solid #C7AB59;
+	box-shadow: 0px 0px 6px #DED2A8;;
+  	width: 100%;
+}
+
+.layout_filtre {
+	margin-left: 5%;
+	margin-right: 5%;
+    display: grid;
+	text-shadow: 0px 0px 6px #DED2A8;
+    grid-template-columns: 260px 1fr;
+    gap: 30px;
+}
+
+.cutie_filtre {
+    background: none;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.cutie_filtre h3 {
+	font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.grup_filtre {
+    margin-bottom: 10px;
+}
+
+.grup_filtre h4 {
+	font-weight: bold;
+	margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.grup_filtre label {
+    display: block;
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+.grup_filtre input[type="number"] {
+    width: 90%;
+    margin-bottom: 8px;
+    padding: 6px 10px;
+    border-radius: 20px;
+    border: none;
+    background: #1d1a19;
+    color: #C7AB59;
+	transition: 0.3s ease;
+}
+
+.grup_filtre:hover input[type="number"] {
+    background: #11100f;
+	color: #DED2A8;
+	text-shadow: 0px 0px 4px #DED2A8;
+}
+
+.cutie_filtre button {
+    width: 100%;
+    padding: 10px;
+    border-radius: 30px;
+    border: none;
+    font-weight: bold;
+    background: linear-gradient(#C7AB59, #DED2A8);
+    cursor: pointer;
+}
+
+#ordonare_produse {
+    font-weight: bold;
+	letter-spacing: 0.5px;
+	width: 100%;
+	padding: 4px 16px;
+	border: none;
+	border-radius: 30px;
+	background: #1d1a19;
+	color: #C7AB59;
+	cursor: pointer;
+	transition: 0.3s ease;
+	display: flex;
+	align-items: center;
+	justify-content: flex-start;
+	gap: 12px;
+	font-size: 15px;
+	line-height: 1;
+}
+
+#ordonare_produse:hover {
+	background: #11100f;
+	color: #DED2A8;
+	text-shadow: 0px 0px 4px #DED2A8;
+}
+
+/* ----------------------------- | Produse | ------------------------------ */
+
+.produse {
+    display: grid;
+    height: 100dvh;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 30px;
+    padding: 30px;
+}
+
+.card_produs {
+    background: #1c1c1c;
+    border-radius: 30px;
+    overflow: visible;
+    position: relative;
+    transition: 0.3s ease, 0.3s ease;
+}
+
+.card_produs:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+}
+
+.card_produs_imagine {
+    background: white;
+    border-radius: 30px;
+    height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card_produs_imagine img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    transition: 0.5s ease;
+}
+
+.card_produs:hover .card_produs_imagine img {
+    transform: scale(1.2);
+}
+
+.card_produs_info {
+    padding: 18px;
+    color: #C7AB59;
+    position: relative;
+}
+
+.card_produs_info::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent, rgba(0,0,0,0.9));
+    opacity: 0;
+    transition: 0.3s ease;
+    pointer-events: none;
+}
+
+.card_produs:hover .card_produs_info::before {
+    color: #DED2A8;
+    opacity: 1;
+}
+
+.card_produs_info h3,
+.card_produs_info .pret,
+.card_produs_info .button_adauga_cos {
+    position: relative;
+    z-index: 1;
+}
+
+.card_produs_info h3 {
+    font-size: 15px;
+    margin-bottom: 8px;
+    color: #C7AB59;
+}
+
+.card_produs_info .pret {
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.card_button_adauga_cos {
+    background: linear-gradient(#C7AB59, #DED2A8);
+    color: #302718;
+    font-weight: bold;
+    border: none;
+    padding: 10px;
+    width: 84%;
+    border-radius: 10px;
+    cursor: pointer;
+    opacity: 0;
+    letter-spacing: 0.5px;
+    transform: translateY(10px);
+    transition: 0.3s ease;
+}
+
+.card_button_adauga_cos:hover {
+    box-shadow: 0 0 10px #DED2A8;
+    text-shadow: 2px 2px 6px #000;
+    letter-spacing: 1px;
+}
+
+.card_produs_actiuni {
+    display: flex;
+    gap: 10px;
+}
+
+.button_wishlist {
+    width: 16%;
+    height: 44px;
+    border-radius: 50%;
+    border: none;
+    background: rgba(255,255,255,0.1);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s ease;
+}
+
+.button_wishlist i {
+    color: #C7AB59;
+    font-size: 18px;
+    transition: 0.3s ease;
+}
+
+.button_wishlist.active {
+    background: linear-gradient(#C7AB59, #DED2A8);
+    transition: 0.3s;
+}
+
+.button_wishlist.active i {
+    color: #302718;
+}
+
+.button_wishlist:hover {
+    transform: scale(1.1);
+}
+
+.card_produs:hover .card_button_adauga_cos {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* MAIN */
+
+body {
+	width: 100%;
+	height: 3000px;
+	padding: 0px;
+	overflow-y: auto;
+	line-height: 1.8;
+	background-color: #2E2622;
+	color: #C7AB59;
+	overflow-x: hidden;
+}
